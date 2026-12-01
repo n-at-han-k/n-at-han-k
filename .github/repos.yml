@@ -47,6 +47,8 @@ sections:
   - title: "💎 gems"
     converge: kettle-jem
     repos:
+      - repo: n-at-han-k/gob
+        description: transpile ruby to go.
       - repo: n-at-han-k/ratalada
         description: create ruby servers as quickly as you can with javascript
       - repo: n-at-han-k/vodozemac-rb
