@@ -8,6 +8,7 @@ I choose a lazy person to do a hard job. Because a lazy person will find an easy
 
 
 ## 💎 gems
+- [gob](https://github.com/n-at-han-k/gob) - transpile ruby to go.
 - [ratalada](https://github.com/n-at-han-k/ratalada) - create ruby servers as quickly as you can with javascript
 - [vodozemac-rb](https://github.com/n-at-han-k/vodozemac-rb) - rust bindings for vodozemac encryption
 - [concat.rb](https://github.com/n-at-han-k/concat.rb) - quickly concatenate files for llm input.
