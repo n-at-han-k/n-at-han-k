@@ -44,10 +44,10 @@ tagline: |
   ```
 
 sections:
-  - title: "🐹 go/gob"
+  - title: "⭐ featured"
     repos:
       - repo: n-at-han-k/cloudfs
-        description: file synchronization for owncloud-based servers
+        description: file synchronization for owncloud-based servers (written in [gob](https://github.com/n-at-han-k/gob))
   - title: "💎 gems"
     converge: kettle-jem
     repos:
