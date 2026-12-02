@@ -7,8 +7,8 @@ I choose a lazy person to do a hard job. Because a lazy person will find an easy
 ```
 
 
-## 🐹 go/gob
-- [cloudfs](https://github.com/n-at-han-k/cloudfs) - file synchronization for owncloud-based servers
+## ⭐ featured
+- [cloudfs](https://github.com/n-at-han-k/cloudfs) - file synchronization for owncloud-based servers (written in [gob](https://github.com/n-at-han-k/gob))
 
 ## 💎 gems
 - [gob](https://github.com/n-at-han-k/gob) - transpile ruby to go.
